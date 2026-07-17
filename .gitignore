@@ -1,0 +1,29 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs and Code Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Local Server & Build Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.logs/
+*.log
+
+# Backup and Temporary Files
+*.bak
+*.tmp
+*.temp
+
+# Personal Assets (Optional: remove if you want to track placeholders)
+assets/docs/resume.pdf

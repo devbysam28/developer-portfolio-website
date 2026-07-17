@@ -1,0 +1,176 @@
+/* ==========================================================================
+   RESPONSIVE LAYOUT BREAKPOINTS & TRANSITIONS
+   ========================================================================== */
+
+/* --- Large Tablets & Small Desktops (max-width: 1024px) --- */
+@media screen and (max-width: 1024px) {
+    html {
+        font-size: 95%; /* Fluidly scales down all typography slightly */
+    }
+
+    .hero-wrapper {
+        gap: 2rem;
+        grid-template-columns: 1.1fr 0.9fr;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .about-grid,
+    .contact-wrapper {
+        gap: 2.5rem;
+    }
+}
+
+/* --- Tablets & Mobile Landscape Devices (max-width: 768px) --- */
+@media screen and (max-width: 768px) {
+    section {
+        padding: 4.5rem 0;
+    }
+
+    .section-header {
+        margin-bottom: 3rem;
+    }
+
+    .section-title {
+        font-size: 2.1rem;
+    }
+
+    /* Mobile Navigation Architecture */
+    .hamburger {
+        display: block;
+        z-index: var(--z-overlay);
+    }
+
+    .hamburger.active i::before {
+        content: "\f00d"; /* Switches FontAwesome icon from bars to 'X' close */
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 75%;
+        max-width: 320px;
+        height: 100vh;
+        background-color: var(--bg-secondary);
+        border-left: 1px solid var(--border-glass);
+        flex-direction: column;
+        justify-content: center;
+        gap: 2.5rem;
+        padding: 2rem;
+        transition: right var(--transition-slow);
+        box-shadow: var(--shadow-lg);
+        z-index: calc(var(--z-overlay) - 1);
+    }
+
+    .nav-menu.active {
+        right: 0;
+    }
+
+    .nav-link {
+        font-size: 1.2rem;
+        display: block;
+        width: max-content;
+    }
+
+    /* Stacked Layout Transformations */
+    .hero-wrapper {
+        grid-template-columns: 1fr;
+        text-align: center;
+        min-height: auto;
+        padding: 3rem 0;
+        gap: 3rem;
+    }
+
+    .hero-content {
+        order: 2;
+    }
+
+    .hero-image-container {
+        order: 1;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-blob {
+        width: 260px;
+        height: 260px;
+    }
+
+    .about-grid,
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-info {
+        order: 2;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    
+    .contact-item {
+        flex: 1 1 calc(50% - 1rem);
+        min-width: 200px;
+    }
+
+    .contact-form {
+        order: 1;
+    }
+}
+
+/* --- Smart Phones & Small Viewports (max-width: 480px) --- */
+@media screen and (max-width: 480px) {
+    html {
+        font-size: 90%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .contact-item {
+        width: 100%;
+    }
+    
+    .cert-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+    
+    .cert-icon {
+        margin-top: 0;
+    }
+}

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio | Code & Design</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Style Sheets -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ==========================================================================
+       NAVIGATION HEADER
+       ========================================================================== -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">&lt;Dev<span>Port</span>/&gt;</a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#certificates" class="nav-link">Credentials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle structural layout theme">
+                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle mobile dynamic nav drawer">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+    <section class="hero-section" id="home">
+        <div class="container hero-wrapper">
+            <div class="hero-content">
+                <p class="hero-subtitle">Hi there, I am a</p>
+                <h1><span class="highlight dynamic-typing" id="typing-target">Software Engineer</span></h1>
+                <p class="hero-description">
+                    Building performant, highly usable, clean web platforms with native architectures. Focused on bringing logic-driven engineering to scalable software solutions.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="hero-blob">
+                    <!-- Replace with personal profile image path -->
+                    <img src="assets/images/profile.jpg" alt="Developer Professional Portrait">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       ABOUT ME & TECH STACK SKILLS
+       ========================================================================== -->
+    <section class="container reveal" id="about">
+        <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">The cross-section of code logic, engineering principles, and creative execution.</p>
+        </div>
+        
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    I am a software engineer specializing in vanilla client architectures and responsive design systems. My methodology focuses on cutting runtime layers away to build clean systems that render efficiently across all viewports.
+                </p>
+                <p>
+                    Whether working with complex algorithmic parsing layouts or writing optimized transactional pipelines, I aim to keep my modules maintainable and decoupled. I document thoroughly and construct layouts for version control readiness.
+                </p>
+                <div style="margin-top: 2rem;">
+                    <!-- Tracked resume download button -->
+                    <a href="assets/docs/resume.pdf" class="btn btn-primary" download>
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+            
+            <div class="tech-categories" id="skills">
+                <div class="tech-group">
+                    <h3>Frontend Development</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML5 System Layouts</span>
+                        <span class="tech-tag">CSS3 Architecture</span>
+                        <span class="tech-tag">Flexbox & Grid Systems</span>
+                        <span class="tech-tag">Vanilla JavaScript (ES6+)</span>
+                        <span class="tech-tag">DOM Manipulation API</span>
+                    </div>
+                </div>
+                
+                <div class="tech-group">
+                    <h3>Backend & Systems</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Node.js Ecosystem</span>
+                        <span class="tech-tag">RESTful Routing APIs</span>
+                        <span class="tech-tag">Relational Database Normalization</span>
+                        <span class="tech-tag">Structured Query Language (SQL)</span>
+                    </div>
+                </div>
+
+                <div class="tech-group">
+                    <h3>Workflow & Tools</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Git / GitHub Workflow</span>
+                        <span class="tech-tag">CI/CD Deployment Pipelines</span>
+                        <span class="tech-tag">Terminal Command-Line Interface</span>
+                        <span class="tech-tag">Performance Performance Profiling</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       SERVICES SECTION
+       ========================================================================== -->
+    <section class="container reveal" id="services">
+        <div class="section-header">
+            <h2 class="section-title">Services</h2>
+            <p class="section-subtitle">High-impact development options built for performance and clear usability metrics.</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>Web Application Architecture</h3>
+                <p>Constructing high-efficiency apps using semantic native structure, maintaining light payloads and snappy load indices.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3>Responsive Design Engineering</h3>
+                <p>Translating structural user wireframes into component-driven layout layers that adapt smoothly to multi-breakpoint devices.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                <h3>Performance Architecture Optimization</h3>
+                <p>Analyzing rendering execution blocks to clean layout shifts, accelerate asset parsing, and maximize accessibility.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       PROJECTS GRID SECTION (GITHUB READY)
+       ========================================================================== -->
+    <section class="container reveal" id="projects">
+        <div class="section-header">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">A collection of open-source work tracked directly inside version control systems.</p>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card">
+                <div class="project-card-content">
+                    <h3>Async Queue Processor</h3>
+                    <p>An optimized asynchronous process controller running sequentially in native JS environment. Handles heavy throughput without causing visual frames to drop.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>Asynchronous API</span>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Source Code</a>
+                        <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Application</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+                <div class="project-card-content">
+                    <h3>Dynamic Layout Builder</h3>
+                    <p>A pure CSS/JS variable grid layout parser constructed to dynamically swap UI themes and structural shapes without runtime framework loading overhead.</p>
+                    <div class="project-tech">
+                        <span>CSS Variables</span>
+                        <span>HTML5 Semantic</span>
+                        <span>DOM Engine</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Source Code</a>
+                        <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Site</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+                <div class="project-card-content">
+                    <h3>REST Client Interface</h3>
+                    <p>A lightweight fetching manager layout displaying remote datasets using clean tokenization metrics, custom sorting, and localized cache synchronization storage.</p>
+                    <div class="project-tech">
+                        <span>Fetch API</span>
+                        <span>JSON Tokens</span>
+                        <span>Local Cache</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Source Code</a>
+                        <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Sandbox Engine</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CERTIFICATES SECTION
+       ========================================================================== -->
+    <section class="container reveal" id="certificates">
+        <div class="section-header">
+            <h2 class="section-title">Certificates</h2>
+            <p class="section-subtitle">Verified professional validations confirming core skills and systems architecture engineering.</p>
+        </div>
+        
+        <div class="certificates-grid">
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+                <div class="cert-info">
+                    <h3>Advanced Algorithms Structural Validation</h3>
+                    <p class="issuer">Tech Institute Guild</p>
+                    <p class="date">Issued March 2025</p>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                <div class="cert-info">
+                    <h3>Full Stack System Deployment Certification</h3>
+                    <p class="issuer">Open-Source Dev Academy</p>
+                    <p class="date">Issued November 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CONTACT FORM & INFO SECTION
+       ========================================================================== -->
+    <section class="container reveal" id="contact">
+        <div class="section-header">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">Have a project, system deployment, or architecture inquiry? Reach out directly.</p>
+        </div>
+        
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="contact-details">
+                        <h3>Direct Email</h3>
+                        <a href="mailto:developer@example.com">developer@example.com</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-details">
+                        <h3>Operating Base</h3>
+                        <p>San Francisco, CA (Remote Ready)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modern Form Layout -->
+            <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Message processing placeholder event.');">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" class="form-control" placeholder="Jane Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" class="form-control" placeholder="jane@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Project Context / Message</label>
+                    <textarea id="message" class="form-control" placeholder="Outline your project scope here..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       FOOTER & SOCIAL LINKS
+       ========================================================================== -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile Link"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile Link"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:developer@example.com" class="social-icon" aria-label="Send Direct Email Link"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2026 Developer Portfolio. Built natively with semantic markup styling constructs.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Hookups -->
+    <script src="js/theme.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
